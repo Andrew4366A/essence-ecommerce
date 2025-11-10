@@ -1,0 +1,162 @@
+.logo{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ff4d4d;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 10px 50px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.logo img {
+  width: 100px;
+  height: auto;
+  cursor: pointer;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  color: black;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4d4d;
+}
+
+/* Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  color: #333;
+}
+
+.nav-icons i {
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-icons i:hover {
+  color: #ff4d4d;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .navbar {
+    padding: 10px 20px;
+  }
+}
+.grid-container {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 20px;
+  background: #F5F1EE;
+
+}
+
+.item1, .item2 {
+  
+  padding: 10px;
+  border-radius: 8px;
+  margin: 20px;
+}
+.item1{
+  padding: 10px;
+}
+.img1{
+  border-radius: 10px;
+}
+.up-buttons{
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  width: 20rem;
+  margin: 20px;
+  height: 2rem;
+  border-width: 0;
+  
+}
+.btn1{
+  margin-right: 20px;
+  border-radius: 5px;
+  background-color: #E25336;
+  color:white;
+  
+  
+}
+.btn2{
+  border-radius: 5px;
+  border-color: #a592929d;
+  box-shadow: 1px 5px 10px 5px rgb(230, 227, 227);
+ 
+}
+.btn2:hover{
+    background-color: #E25336;
+    color: #F5F1EE;
+  }
+.head1{
+  color: #74593E;
+}
+.head2{
+  color: #E25336;
+}
+.first-head{
+  font-weight: bold;
+  font-size: 3rem;
+}
+.first-para{
+  color:#7c736a ;
+}
+.rating-container{
+  color: #74593E;
+}
+.mail-container{
+  background-color: #f7f4f1;
+}
+.card:hover{
+  color:#de2a2a;
+  border-color: #E25336;
+  box-shadow: 1px 5px 10px 5px rgb(175, 53, 53);
+}
+.icon-overlay {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .icon-overlay {
+  opacity: 1;
+}
